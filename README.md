@@ -25,6 +25,7 @@ This is (as yet) a non-official repository for MyST plugins.
 | manim | Adds a `manim` admonition that allows you to create interactive animations with `manim-web` JS library | directive | loads `manim-web` package from CDN | in development | Yehor Korotenko ( @DobbiKov ) | - |
 | hypothesis | Enables hypothesis in the entire project | transform | change esm in hypothesis.mjs | tested | Freek Pols | - |
 | myst-annotate | Private, local highlighting (five colours, layered) and annotation (Markdown + math) of page text, with copy buttons and a sidebar for annotations, highlights and page notes; everything stays in the reader's browser | transform (anywidget) | Browser with the CSS Custom Highlight API | in development | Grady Dillon (@gradill22) | [Link](https://github.com/gradill22/myst-annotate/releases/download/v0.2.1/myst-annotate.mjs) |
+| [myst-slides](https://github.com/afeld/myst-slides) | Publishes reveal.js slides for notebooks with slide metadata and adds a "View as slides" link to each notebook's page | transform | nbconvert | in development | Aidan Feldman | - |
 
 ## Contribute
 We welcome new plugins! To share your plugin, please fork this repository, add your plugin, update the gallery table below and include an example page to demonstrate its output (note that the toc is in the toc.yml file), then submit a pull request. Edits and improvements to existing plugins are also encouraged.
