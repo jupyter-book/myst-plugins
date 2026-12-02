@@ -20,6 +20,7 @@ project:
     - file: example/footer.md
     - file: example/manim.md
     - file: example/foldable-solutions.md
+    - file: example/nowrap.md
     
     - title: GitHub Plugins
       file: example/github-plugins.md
